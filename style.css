@@ -1,0 +1,273 @@
+/* ---------- Colors and basic settings ---------- */
+:root {
+  --bg: #f2f6f4;
+  --white: #ffffff;
+  --text: #17212b;
+  --muted: #4d5d69;
+  --main: #0e6b63;
+  --accent: #e7a10c;
+  --line: #cfdad5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.7;
+  background-color: var(--bg);
+  color: var(--text);
+}
+
+/* ---------- Header and navigation ---------- */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 5%;
+  background-color: var(--white);
+  border-bottom: 1px solid var(--line);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.4rem;
+  color: var(--main);
+}
+
+nav a {
+  margin-right: 16px;
+  text-decoration: none;
+  color: var(--text);
+  font-weight: bold;
+  border-bottom: 3px solid transparent;
+}
+
+nav a:hover {
+  border-bottom-color: var(--accent);
+}
+
+/* ---------- Sections ---------- */
+main section {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 60px 5%;
+}
+
+section h2 {
+  margin-top: 0;
+  font-size: 2rem;
+  color: var(--main);
+}
+
+#home {
+  padding-top: 90px;
+  padding-bottom: 90px;
+}
+
+#home h2 {
+  font-size: 2.6rem;
+  color: var(--text);
+}
+
+#home p {
+  font-size: 1.15rem;
+  color: var(--muted);
+}
+
+/* Link that looks like a button */
+#home a {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 12px 24px;
+  background-color: var(--main);
+  color: var(--white);
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 8px;
+}
+
+#home a:hover {
+  background-color: #0a524c;
+}
+
+/* ---------- Education cards ---------- */
+article {
+  background-color: var(--white);
+  border: 1px solid var(--line);
+  border-left: 5px solid var(--accent);
+  border-radius: 8px;
+  padding: 14px 20px;
+  margin-bottom: 16px;
+}
+
+article h3 {
+  margin: 0 0 6px;
+}
+
+article p {
+  margin: 0;
+  color: var(--muted);
+}
+
+/* ---------- Contact ---------- */
+address {
+  font-style: normal;
+}
+
+a {
+  color: var(--main);
+}
+
+/* ---------- Footer ---------- */
+footer {
+  text-align: center;
+  padding: 20px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+}
+
+footer p {
+  margin: 0;
+}
+
+/* ---------- Mobile screens ---------- */
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  nav a {
+    display: inline-block;
+    margin-right: 12px;
+  }
+
+  #home h2 {
+    font-size: 2rem;
+  }
+} /* ---------- Skill tags ---------- */
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  list-style: none;
+  padding: 0;
+  margin: 0 0 24px;
+}
+
+.tags li {
+  background-color: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 6px 16px;
+}/* ---------- Contact form ---------- */
+form {
+  background-color: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 20px;
+  margin-top: 10px;
+}
+
+.field {
+  margin-bottom: 16px;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 10px;
+  font-size: 1rem;
+  font-family: inherit;
+  color: var(--text);
+  background-color: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+
+input.invalid,
+textarea.invalid {
+  border-color: #b42318;
+}
+
+.error {
+  color: #b42318;
+  font-size: 0.9rem;
+  margin: 4px 0 0;
+  min-height: 1.2em;
+}
+
+.success {
+  color: var(--main);
+  font-weight: bold;
+}
+
+form button {
+  padding: 12px 24px;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #ffffff;
+  background-color: var(--main);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* ---------- Theme button ---------- */
+#themeBtn {
+  padding: 6px 14px;
+  font-size: 0.95rem;
+  color: var(--text);
+  background-color: transparent;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* ---------- Dark mode colors ---------- */
+[data-theme="dark"] {
+  --bg: #10181d;
+  --white: #17232a;
+  --text: #e8eff0;
+  --muted: #9db0b5;
+  --main: #4cc2b5;
+  --line: #2a3b43;
+}
+
+[data-theme="dark"] #home a,
+[data-theme="dark"] form button {
+  color: #08201d;
+}
+
+[data-theme="dark"] #home a:hover {
+  background-color: #7ad6cb;
+}
+/* ---------- Profile photo ---------- */
+.profile-photo {
+  display: block;
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid var(--accent);
+  margin: 0 0 20px;
+}

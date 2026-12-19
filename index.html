@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ofira Abidela | Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Ofira Abidela</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+        <button id="themeBtn" type="button">Dark mode</button>
+  </header>
+
+  <main>
+    <section id="home">
+      <h2>Hello, I'm Ofira Abidela</h2>
+            <img src="images/profile.jpg" alt="Portrait of Ofira Abidela" class="profile-photo" width="180" height="180">
+      <p>I am a 3rd-year Information Systems student at Wollo University, Kombolcha Institute of Technology.</p>
+      <a href="#contact">Contact me</a>
+    </section>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p>I was born in Ataye, North Shewa, and I did my high school at Biraro School in Kombolcha. Today I study Information Systems at Wollo University.</p>
+      <p>I love reading books and learning new things.</p>
+    </section>
+
+        <section id="skills">
+      <h2>Skills</h2>
+      <h3>Technical skills</h3>
+      <ul class="tags">
+        <li>HTML5</li>
+        <li>CSS3</li>
+        <li>JavaScript (learning)</li>
+        <li>Git and GitHub</li>
+        <li>SQL and databases</li>
+        <li>VS Code</li>
+      </ul>
+      <h3>Soft skills</h3>
+      <ul class="tags">
+        <li>Reading and learning</li>
+        <li>Teamwork</li>
+        <li>Time management</li>
+        <li>Problem solving</li>
+      </ul>
+    </section>
+
+        <section id="projects">
+      <h2>Projects</h2>
+      <article>
+        <h3>HTML practice pages (oufera)</h3>
+        <p>A GitHub repository where I practise HTML pages and learn version control with Git and GitHub.</p>
+        <p><a href="https://github.com/abdellaoufeyra-rgb/oufera" target="_blank" rel="noopener">View the repository</a></p>
+      </article>
+      <article>
+        <h3>Digital literacy research (group project)</h3>
+        <p>A group research project about digital literacy and the adoption of emerging technologies, written in five chapters.</p>
+      </article>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <article>
+        <h3>BSc in Information Systems</h3>
+        <p>Wollo University, Kombolcha Institute of Technology (currently 3rd year)</p>
+      </article>
+      <article>
+        <h3>High School</h3>
+        <p>Biraro School, Kombolcha</p>
+      </article>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>You can reach me here:</p>
+      <address>
+        <p>Email: <a href="mailto:abdellaoufyra@gmail.com">abdellaoufyra@gmail.com</a></p>
+        <p>GitHub: <a href="https://github.com/abdellaoufeyra-rgb" target="_blank" rel="noopener">github.com/abdellaoufeyra-rgb</a></p>
+        <p>Location: Kombolcha, Ethiopia</p>
+      </address>
+            <h3>Send me a message</h3>
+      <form id="contactForm" novalidate>
+        <div class="field">
+          <label for="name">Full name</label>
+          <input type="text" id="name" name="name" required minlength="2">
+          <p class="error" id="nameError"></p>
+        </div>
+
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+          <p class="error" id="emailError"></p>
+        </div>
+
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required minlength="10"></textarea>
+          <p class="error" id="messageError"></p>
+        </div>
+
+        <button type="submit">Send message</button>
+        <p class="success" id="formStatus"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Ofira Abidela</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
